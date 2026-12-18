@@ -18,6 +18,15 @@
       "tintColor": "F59E0B",
       "versions": [
         {
+          "version": "0.4.0",
+          "buildVersion": "13",
+          "date": "2026-12-18T19:11:03Z",
+          "localizedDescription": "تحديث فودو للأفلام والمسلسلات والبحث والترجمة العربية، ومقدمة جديدة وشعارات ومعاينات تلقائية للأعمال وتحسين اختيار الجودة والاستئناف.",
+          "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.4.0/Cinema-iQ-iPhone-iPad-0.4.0-unsigned.ipa",
+          "size": 54058312,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.9",
           "buildVersion": "12",
           "date": "2026-11-26T06:15:46Z",
@@ -114,11 +123,11 @@
           "NSLocalNetworkUsageDescription": "للاتصال بمصادر IPTV داخل شبكتك."
         }
       },
-      "version": "0.3.9",
-      "versionDate": "2026-11-26T06:15:46Z",
-      "versionDescription": "بوسترات TMDB لبطاقات الأعمال، وبوستر بعرض الشاشة في الوضع العمودي، وتقييمات TMDB للحلقات مع الرجوع إلى OMDb عند الحاجة. أيقونة جديدة وتحميل أسرع للصور المخزّنة، ويتوقف بث التلفزيون عند مغادرة تبويبه.",
-      "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.3.9/Cinema-iQ-iPhone-iPad-0.3.9-unsigned.ipa",
-      "size": 53396058
+      "version": "0.4.0",
+      "versionDate": "2026-12-18T19:11:03Z",
+      "versionDescription": "تحديث فودو للأفلام والمسلسلات والبحث والترجمة العربية، ومقدمة جديدة وشعارات ومعاينات تلقائية للأعمال وتحسين اختيار الجودة والاستئناف.",
+      "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.4.0/Cinema-iQ-iPhone-iPad-0.4.0-unsigned.ipa",
+      "size": 54058312
     }
   ],
   "news": []
