@@ -5,7 +5,7 @@
   "subtitle": "إصدارات Cinema iQ للآيفون والآيباد",
   "description": "المصدر الرسمي لنسخ Cinema iQ للآيفون والآيباد. يتطلب iOS أو iPadOS 18 أو أحدث وتوقيع التطبيق عند التثبيت.",
   "website": "https://github.com/3hasnawi/Cinema-IQ-Releases",
-  "iconURL": "https://raw.githubusercontent.com/3hasnawi/Cinema-IQ-Releases/main/icons/cinema-iq.png?v=0.3.9",
+  "iconURL": "https://raw.githubusercontent.com/3hasnawi/Cinema-IQ-Releases/main/icons/cinema-iq.png?v=0.4.1",
   "tintColor": "F59E0B",
   "apps": [
     {
@@ -14,9 +14,18 @@
       "developerName": "3hasnawi",
       "subtitle": "سينمانا وفودو على الآيفون والآيباد",
       "localizedDescription": "تطبيق Cinema iQ للآيفون والآيباد لتصفح المحتوى ومشاهدته من المصادر المدعومة، مع المفضلة وسجل المشاهدة واستكمال الفيديو والمزامنة. يجب الاتصال بالشبكة الداعمة لمصدر المحتوى. ملف IPA غير موقّع؛ التثبيت يحتاج التوقيع من أداة التثبيت الخاصة بك.",
-      "iconURL": "https://raw.githubusercontent.com/3hasnawi/Cinema-IQ-Releases/main/icons/cinema-iq.png?v=0.3.9",
+      "iconURL": "https://raw.githubusercontent.com/3hasnawi/Cinema-IQ-Releases/main/icons/cinema-iq.png?v=0.4.1",
       "tintColor": "F59E0B",
       "versions": [
+        {
+          "version": "0.4.1",
+          "buildVersion": "14",
+          "date": "2026-12-20T10:07:24Z",
+          "localizedDescription": "قنوات عربية مدمجة مع دليل حسب الدولة وبحث ومفضلة، ومشغّل مبسّط مع تحكم بالصوت من يمين الشاشة. معاينات تلقائية في الرئيسية والتفاصيل، وأيقونة جديدة وصور شخصية وإعدادات حساب محسّنة.",
+          "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.4.1/Cinema-iQ-iPhone-iPad-0.4.1-unsigned.ipa",
+          "size": 54344946,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.4.0",
           "buildVersion": "13",
@@ -123,11 +132,11 @@
           "NSLocalNetworkUsageDescription": "للاتصال بمصادر IPTV داخل شبكتك."
         }
       },
-      "version": "0.4.0",
-      "versionDate": "2026-12-18T19:11:03Z",
-      "versionDescription": "تحديث فودو للأفلام والمسلسلات والبحث والترجمة العربية، ومقدمة جديدة وشعارات ومعاينات تلقائية للأعمال وتحسين اختيار الجودة والاستئناف.",
-      "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.4.0/Cinema-iQ-iPhone-iPad-0.4.0-unsigned.ipa",
-      "size": 54058312
+      "version": "0.4.1",
+      "versionDate": "2026-12-20T10:07:24Z",
+      "versionDescription": "قنوات عربية مدمجة مع دليل حسب الدولة وبحث ومفضلة، ومشغّل مبسّط مع تحكم بالصوت من يمين الشاشة. معاينات تلقائية في الرئيسية والتفاصيل، وأيقونة جديدة وصور شخصية وإعدادات حساب محسّنة.",
+      "downloadURL": "https://github.com/3hasnawi/Cinema-IQ-Releases/releases/download/ios-v0.4.1/Cinema-iQ-iPhone-iPad-0.4.1-unsigned.ipa",
+      "size": 54344946
     }
   ],
   "news": []
